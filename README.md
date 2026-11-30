@@ -84,7 +84,7 @@ Mokxi Simulation: https://mokxi.com/p/6rILVY0zqy5UaTNO?utm_source=share&utm_medi
 
 The complete source code is available in this repository.
 
-File: "motion_detector.ino"
+
 
 12. Applications
 
